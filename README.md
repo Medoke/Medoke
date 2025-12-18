@@ -1,6 +1,6 @@
 ## About
 - Hi, I’m Medok, my name is Oleksandr.
-- I’m interested in localizing apps/sites/anything into Russian/Ukrainian.
+- I’m interested in localizing apps/sites/anything into Ukrainian.
 - Have basic knowledge of ![](https://img.shields.io/badge/code-HTML-informational?style=flat&logo=html5&logoColor=white&color=informational) and ![](https://img.shields.io/badge/code-CSS-informational?style=flat&logo=css3&logoColor=white&color=informational)
 - I’m currently learning ![](https://img.shields.io/badge/code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=informational) and then will move next to ![](https://img.shields.io/badge/front-React.js-informational?style=flat&logo=react&logoColor=white&color=informational)
 - I’m using ![](https://img.shields.io/badge/OS-Windows%2011-informational?style=flat&logo=windows&logoColor=white&color=informational) OS on my PC.
